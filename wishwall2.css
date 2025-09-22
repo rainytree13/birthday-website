@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+html, body {
+  cursor: url("cursor.cur"), default; /* This sets your custom cursor */
+  margin: 0px;
+  background-image: url(cloud.jpg);
+  background-size: cover; /* Ensures the image covers the entire screen */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-attachment: fixed; /* Keeps the background fixed while scrolling */
+  background-position: center center; /* Centers the image properly */
+  color: #050505; /* Soft white text */
+  font-family: 'Cedarville Cursive', cursive;
+}
+
+  #toggle-music {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    cursor: url("cursor.cur"), default;
+    z-index: 9999;
+}
+
+#music-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    cursor: url("cursor.cur"), default;
+    transition: transform 0.3s ease-in-out;
+    filter: drop-shadow(0px 0px 10px #91dcf5);
+}
+
+#toggle-music:hover #music-icon {
+    transform: scale(1.1);
+}
+  .heading { 
+    font-family: 'Pixelify Sans', sans-serif;
+    text-align: center;
+    font-size: 10rem;
+    color:#F0F0F0;
+    font-weight: bold;
+    text-shadow: 3px 3px 0px #FFC7E6; /* Soft pixel shadow */
+  }
+  div#background {
+    height: 700px;
+    width: 100%;
+    background: transparent; /* Dark gradient */
+    padding-top: 20px;
+    cursor: url("cursor.cur"), default;
+  }
+  
+  div#gallery {
+    width: 1700px;
+    margin: auto;
+  }
+  
+  #background img {
+    height: 300px;
+    margin: 0px;
+  }
+  
+  #background figure {
+    float: left;
+    position: relative;
+
+    background-color:rgb(255, 255, 255);
+    text-align: center;
+    font-size: 15px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 1px 2px 3px black;
+  }
+  
+  figure.pic1 {
+    -webkit-transform : rotate(-10deg);
+    z-index: 1;
+  }
+  
+  figure.pic2 {
+    -webkit-transform : rotate(15deg);
+    z-index: 2;
+  }
+  
+  figure.pic3 {
+    -webkit-transform : rotate(-25deg);
+    z-index: 1;
+  }
+  
+  figure.pic4 {
+    -webkit-transform : rotate(5deg);
+    z-index: 1;
+  }
+
+  figure.pic5 {
+    -webkit-transform : rotate(-9deg);
+    z-index: 1;
+  }
+
+figure.pic6 {
+  -webkit-transform : rotate(5deg);
+  z-index:1;
+}
+
+figure.pic7 {
+  -webkit-transform : rotate(2deg);
+  z-index:1;
+}
+
+figure.pic8 {
+  -webkit-transform : rotate(-13deg);
+  z-index:1;
+}
+
+figure.pic9 {
+  -webkit-transform : rotate(-7deg);
+  z-index:1;
+}
+
+figure.pic10 {
+  -webkit-transform : rotate(2deg);
+  z-index:5;
+}
+
+figure.pic11 {
+ -webkit-transform : rotate(-3deg);
+  z-index:1;
+}
+
+figure.pic12 {
+    -webkit-transform : rotate(-7deg);
+     z-index:2;
+   }
+   
+figure.pic13 {
+    -webkit-transform : rotate(-25deg);
+     z-index:3;
+   }
+
+#background figure:hover {
+  box-shadow: 5px 10px 100px black;
+  -webkit-transform: scale(1.1,1.1);
+  z-index: 20;
+}
